@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Профиль разработчика - akzhelenb</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <nav class="nav">
+                <div class="nav-brand">
+                    <h2>akzhelenb</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#profile" class="nav-link active">Профиль</a></li>
+                    <li><a href="#projects" class="nav-link">Проекты</a></li>
+                    <li><a href="#resume" class="nav-link">Резюме</a></li>
+                    <li><button class="edit-profile-btn" onclick="toggleEditMode()">
+                        <i class="fas fa-edit"></i> Редактировать
+                    </button></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Profile Section -->
+            <section id="profile" class="profile-section">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <img id="profile-photo" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face" alt="Фото профиля" onerror="this.src='https://via.placeholder.com/300x300/667eea/ffffff?text=Photo'">
+                        </div>
+                        <div class="profile-info">
+                            <h1 id="profile-name">Имя Разработчика</h1>
+                            <p class="profile-title" id="profile-title">Full-Stack Developer</p>
+                            <div class="profile-location">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span id="profile-location">Казахстан</span>
+                            </div>
+                            <div class="profile-links">
+                                <a href="https://github.com/akzhelenb" target="_blank" class="social-link github">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                                <a href="#" id="resume-link" class="social-link resume" onclick="downloadResume()">
+                                    <i class="fas fa-file-pdf"></i> Резюме PDF
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="profile-description">
+                        <h3>Обо мне</h3>
+                        <p id="profile-description">
+                            Я начинающий веб-разработчик с интересом к созданию современных веб-приложений. 
+                            Изучаю различные технологии и стремлюсь к созданию качественных и функциональных проектов.
+                        </p>
+                    </div>
+
+                    <div class="profile-skills">
+                        <h3>Навыки</h3>
+                        <div class="skills-grid" id="skills-container">
+                            <div class="skill-item">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-java"></i>
+                                <span>Java</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-contact">
+                        <h3>Контактная информация</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span id="profile-email">email@example.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span id="profile-phone">+7 (XXX) XXX-XX-XX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects Section -->
+            <section id="projects" class="projects-section" style="display: none;">
+                <h2>Мои проекты</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/4a90e2/ffffff?text=Vet+Clinic" alt="Vet Clinic">
+                        </div>
+                        <div class="project-content">
+                            <h3>Vet Clinic — Учёт собак</h3>
+                            <p>Система управления и учета собак в ветеринарной клинике. Позволяет добавлять новых собак в базу данных с указанием клички, возраста и породы, а также просматривать карточки зарегистрированных животных.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://akzhelenb.github.io/vetclinic/" target="_blank" class="project-link demo">
+                                    <i class="fas fa-eye"></i> Демо
+                                </a>
+                                <a href="https://github.com/akzhelenb/vetclinic" target="_blank" class="project-link code">
+                                    <i class="fab fa-github"></i> Код
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://via.placeholder.com/400x250/e74c3c/ffffff?text=AirAsia" alt="AirAsia">
+                        </div>
+                        <div class="project-content">
+                            <h3>AirAsia - Туристическое агентство</h3>
+                            <p>Веб-платформа для туристического агентства, специализирующегося на авторских турах по Азии. Включает онлайн-бронирование, каталог туров, систему отзывов и контактную информацию.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://akzhelenb.github.io/qwerty777/" target="_blank" class="project-link demo">
+                                    <i class="fas fa-eye"></i> Демо
+                                </a>
+                                <a href="https://github.com/akzhelenb/qwerty777" target="_blank" class="project-link code">
+                                    <i class="fab fa-github"></i> Код
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resume Section -->
+            <section id="resume" class="resume-section" style="display: none;">
+                <h2>Моё резюме</h2>
+                <div class="resume-preview">
+                    <div class="resume-content">
+                        <header class="resume-header">
+                            <h1 id="resume-name">Имя Разработчика</h1>
+                            <h3 id="resume-title">Full-Stack Developer</h3>
+                            <div class="resume-contact">
+                                <span id="resume-email">email@example.com</span> | 
+                                <span id="resume-phone">+7 (XXX) XXX-XX-XX</span> | 
+                                <span id="resume-location">Казахстан</span>
+                            </div>
+                        </header>
+
+                        <section class="resume-section-content">
+                            <h3>Навыки</h3>
+                            <ul id="resume-skills">
+                                <li>HTML5 / CSS3 - Профессиональный уровень</li>
+                                <li>JavaScript - Средний уровень</li>
+                                <li>Python - Базовый уровень</li>
+                                <li>Java - Базовый уровень</li>
+                                <li>Адаптивный дизайн</li>
+                                <li>Кроссбраузерная совместимость</li>
+                            </ul>
+                        </section>
+
+                        <section class="resume-section-content">
+                            <h3>Проекты</h3>
+                            <div class="resume-project">
+                                <h4>Vet Clinic — Учёт собак</h4>
+                                <p><strong>Описание:</strong> Система управления собаками в ветеринарной клинике</p>
+                                <p><strong>Технологии:</strong> HTML, CSS, JavaScript</p>
+                                <p><strong>Ссылка:</strong> <a href="https://akzhelenb.github.io/vetclinic/">https://akzhelenb.github.io/vetclinic/</a></p>
+                            </div>
+                            <div class="resume-project">
+                                <h4>AirAsia - Туристическое агентство</h4>
+                                <p><strong>Описание:</strong> Веб-платформа для бронирования авторских туров по Азии</p>
+                                <p><strong>Технологии:</strong> HTML, CSS, JavaScript</p>
+                                <p><strong>Ссылка:</strong> <a href="https://akzhelenb.github.io/qwerty777/">https://akzhelenb.github.io/qwerty777/</a></p>
+                            </div>
+                        </section>
+
+                        <section class="resume-section-content">
+                            <h3>Образование</h3>
+                            <p><strong id="resume-education-institution">Учебное заведение</strong></p>
+                            <p id="resume-education-degree">Специальность</p>
+                            <p id="resume-education-year">Год окончания</p>
+                        </section>
+                    </div>
+                </div>
+                <div class="resume-actions">
+                    <button onclick="downloadResume()" class="btn-primary">
+                        <i class="fas fa-download"></i> Скачать PDF
+                    </button>
+                    <button onclick="printResume()" class="btn-secondary">
+                        <i class="fas fa-print"></i> Печать
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Edit Profile Modal -->
+        <div id="edit-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Редактирование профиля</h2>
+                    <span class="close" onclick="toggleEditMode()">&times;</span>
+                </div>
+                <form id="profile-form" class="profile-form">
+                    <div class="form-group">
+                        <label for="edit-name">Имя:</label>
+                        <input type="text" id="edit-name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-title">Должность:</label>
+                        <input type="text" id="edit-title" name="title" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-location">Местоположение:</label>
+                        <input type="text" id="edit-location" name="location" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-description">Описание:</label>
+                        <textarea id="edit-description" name="description" rows="4" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-email">Email:</label>
+                        <input type="email" id="edit-email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-phone">Телефон:</label>
+                        <input type="tel" id="edit-phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-photo">URL фото:</label>
+                        <input type="url" id="edit-photo" name="photo">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-skills">Навыки (через запятую):</label>
+                        <input type="text" id="edit-skills" name="skills" placeholder="HTML5, CSS3, JavaScript, Python, Java">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-education-institution">Учебное заведение:</label>
+                        <input type="text" id="edit-education-institution" name="educationInstitution">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-education-degree">Специальность:</label>
+                        <input type="text" id="edit-education-degree" name="educationDegree">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="edit-education-year">Год окончания:</label>
+                        <input type="text" id="edit-education-year" name="educationYear">
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" onclick="toggleEditMode()" class="btn-cancel">Отмена</button>
+                        <button type="submit" class="btn-save">Сохранить</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
